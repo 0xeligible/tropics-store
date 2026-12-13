@@ -1,7 +1,7 @@
 # TROPICS Official Online Store
 
 Toko online resmi TROPICS (@tropics.dept) — Tropical Rage, New Archive © 2026.
-Checkout via WhatsApp admin (6281617078076).
+Checkout via WhatsApp admin (0856-9437-8881 (6285694378881) · Email: tropics.dept@gmail.com).
 
 Live: https://tropics-store.vercel.app
 Repo: https://github.com/0xeligible/tropics-store
